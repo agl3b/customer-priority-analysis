@@ -916,6 +916,7 @@ expected_result = pd.Series(
 valid_data = (
     orders_with_policy["delivery_days"].notna()
     & orders_with_policy["target_days_max"].notna()
+    & (orders_with_policy["delivery_days"] >= 0)
 )
 
 within_target_check = (
