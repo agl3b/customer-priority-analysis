@@ -77,7 +77,7 @@ Requirements
 
 * Python
 * Pandas
-* Matplolit
+* Matplotlib
 * SQL
 * SQLite
 
